@@ -6,7 +6,7 @@
 
 소프트웨어 인재육성 캠프 **동상** · 5인 팀(조원: 센서 연결 · SQL 서버 관리 · 대시보드 담당)
 
-**프로젝트 상세 → [Notion 포트폴리오](https://zany-meeting-aba.notion.site/39083f9aaedb803a8c26d5dd74c0e4f9)**
+**프로젝트 상세 → [Notion 포트폴리오](https://zany-meeting-aba.notion.site/aed83f9aaedb825ca8f98192b78a4837)**
 **발표 자료·시연 → [Google Drive](https://drive.google.com/drive/folders/1TD0pxugTTwWcMutPNwRT_jibLmgag3fx)**
 
 ## 시스템 구성
